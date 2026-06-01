@@ -1,0 +1,14 @@
+[
+  { "id": "brave",       "label": "Brave",       "type": "personality", "effect": { "combat": 2, "diplomacy": -1 } },
+  { "id": "ambitious",   "label": "Ambitious",   "type": "personality", "effect": { "leadership": 2 } },
+  { "id": "honest",      "label": "Honest",      "type": "personality", "effect": { "diplomacy": 1 } },
+  { "id": "greedy",      "label": "Greedy",      "type": "personality", "effect": { "trade": 2, "diplomacy": -1 } },
+  { "id": "charismatic", "label": "Charismatic", "type": "personality", "effect": { "diplomacy": 3 } },
+  { "id": "intelligent", "label": "Intelligent", "type": "genetic",     "effect": { "learning": 3 } },
+  { "id": "lazy",        "label": "Lazy",        "type": "personality", "effect": { "leadership": -2, "trade": -1 } },
+  { "id": "cruel",       "label": "Cruel",       "type": "personality", "effect": { "combat": 1, "diplomacy": -3 } },
+  { "id": "kind",        "label": "Kind",        "type": "personality", "effect": { "diplomacy": 2, "stewardship": 1 } },
+  { "id": "healthy",     "label": "Healthy",     "type": "genetic",     "effect": { "longevity": 10 } },
+  { "id": "frail",       "label": "Frail",       "type": "genetic",     "effect": { "longevity": -10 } },
+  { "id": "shrewd",      "label": "Shrewd",      "type": "personality", "effect": { "trade": 2, "stewardship": 2 } }
+]

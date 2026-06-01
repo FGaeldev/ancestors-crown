@@ -1,0 +1,176 @@
+[
+  {
+    "id": "harvest_boom",
+    "title": "Bountiful Harvest",
+    "description": "The fields yield more than expected this season. The family coffers swell.",
+    "weight": 10,
+    "condition": null,
+    "choices": [
+      { "label": "Reinvest in the estate", "effect": { "wealth": 20, "prestige": 5 } },
+      { "label": "Share with the village", "effect": { "wealth": 5, "prestige": 15, "reputation": "honorable" } }
+    ]
+  },
+  {
+    "id": "disease_outbreak",
+    "title": "Plague Creeps Closer",
+    "description": "A sickness spreads through the region. The family must decide how to respond.",
+    "weight": 7,
+    "condition": null,
+    "choices": [
+      { "label": "Quarantine the estate", "effect": { "wealth": -10, "prestige": -5, "health_save": true } },
+      { "label": "Pray for divine mercy",  "effect": { "prestige": 5 } }
+    ]
+  },
+  {
+    "id": "merchant_deal",
+    "title": "Lucrative Trade Offer",
+    "description": "A traveling merchant offers a partnership. The terms are risky but promising.",
+    "weight": 9,
+    "condition": { "skill": "trade", "min": 2 },
+    "choices": [
+      { "label": "Accept the partnership", "effect": { "wealth": 40, "prestige": 10 } },
+      { "label": "Negotiate better terms", "effect": { "wealth": 25, "prestige": 5 } },
+      { "label": "Decline",               "effect": {} }
+    ]
+  },
+  {
+    "id": "noble_visit",
+    "title": "A Noble Visits",
+    "description": "A noble from a nearby house arrives requesting hospitality. How you receive them matters.",
+    "weight": 8,
+    "condition": null,
+    "choices": [
+      { "label": "Host a grand feast",   "effect": { "wealth": -15, "prestige": 20 } },
+      { "label": "Receive them modestly","effect": { "prestige": 8 } },
+      { "label": "Turn them away",       "effect": { "prestige": -10, "reputation": "ruthless" } }
+    ]
+  },
+  {
+    "id": "bandit_raid",
+    "title": "Bandits on the Road",
+    "description": "Armed bandits have been spotted near your lands. Caravans are at risk.",
+    "weight": 6,
+    "condition": null,
+    "choices": [
+      { "label": "Hire guards",          "effect": { "wealth": -20, "prestige": 5 } },
+      { "label": "Lead the militia",     "effect": { "wealth": -5, "prestige": 15 } },
+      { "label": "Ignore the threat",   "effect": { "wealth": -30 } }
+    ]
+  },
+  {
+    "id": "child_prodigy",
+    "title": "A Gifted Child",
+    "description": "One of your children shows remarkable aptitude. How do you nurture this gift?",
+    "weight": 5,
+    "condition": { "hasChildren": true },
+    "choices": [
+      { "label": "Send them to a scholar",  "effect": { "wealth": -10, "heir_skill_bonus": "learning" } },
+      { "label": "Teach them yourself",     "effect": { "heir_skill_bonus": "leadership" } }
+    ]
+  },
+  {
+    "id": "fire",
+    "title": "Fire in the Night",
+    "description": "A fire breaks out near your estate. Quick decisions must be made.",
+    "weight": 5,
+    "condition": null,
+    "choices": [
+      { "label": "Organize a bucket chain", "effect": { "wealth": -15, "prestige": 10 } },
+      { "label": "Salvage what you can",    "effect": { "wealth": -30 } }
+    ]
+  },
+  {
+    "id": "marriage_offer",
+    "title": "A Marriage Proposal",
+    "description": "A neighboring family seeks to unite through marriage. The match could prove beneficial.",
+    "weight": 7,
+    "condition": { "hasChildren": true },
+    "choices": [
+      { "label": "Accept the alliance",    "effect": { "prestige": 20, "wealth": 15 } },
+      { "label": "Politely decline",       "effect": {} },
+      { "label": "Counter with demands",   "effect": { "prestige": 10, "wealth": 30 } }
+    ]
+  },
+  {
+    "id": "old_debt",
+    "title": "A Debt Recalled",
+    "description": "An old creditor arrives demanding repayment of a loan you had nearly forgotten.",
+    "weight": 6,
+    "condition": null,
+    "choices": [
+      { "label": "Pay in full",            "effect": { "wealth": -25, "reputation": "honorable" } },
+      { "label": "Negotiate payment plan", "effect": { "wealth": -10, "prestige": -5 } },
+      { "label": "Dispute the claim",      "effect": { "prestige": -15, "reputation": "ruthless" } }
+    ]
+  },
+  {
+    "id": "scholar_arrives",
+    "title": "A Scholar Seeks Shelter",
+    "description": "A learned traveler requests refuge for the winter. Hosting them could be valuable.",
+    "weight": 6,
+    "condition": null,
+    "choices": [
+      { "label": "Welcome them warmly",  "effect": { "wealth": -5, "prestige": 10, "heir_skill_bonus": "learning" } },
+      { "label": "House them briefly",   "effect": { "prestige": 5 } },
+      { "label": "Send them away",       "effect": {} }
+    ]
+  },
+  {
+    "id": "tournament",
+    "title": "Regional Tournament",
+    "description": "A tournament is announced in a nearby city. Glory and prizes await the bold.",
+    "weight": 7,
+    "condition": null,
+    "choices": [
+      { "label": "Enter the tournament",   "effect": { "wealth": 20, "prestige": 25 } },
+      { "label": "Sponsor a competitor",   "effect": { "wealth": -15, "prestige": 10 } },
+      { "label": "Skip it",               "effect": {} }
+    ]
+  },
+  {
+    "id": "crop_failure",
+    "title": "The Crops Have Failed",
+    "description": "A dry summer has devastated the harvest. Difficult months lie ahead.",
+    "weight": 6,
+    "condition": null,
+    "choices": [
+      { "label": "Buy grain from traders",   "effect": { "wealth": -20 } },
+      { "label": "Ration supplies strictly", "effect": { "prestige": -5 } }
+    ]
+  },
+  {
+    "id": "spy_discovered",
+    "title": "A Spy in the House",
+    "description": "You discover a servant has been passing information to a rival family.",
+    "weight": 4,
+    "condition": null,
+    "choices": [
+      { "label": "Execute them publicly",        "effect": { "prestige": 10, "reputation": "ruthless" } },
+      { "label": "Imprison and question",        "effect": { "prestige": 5 } },
+      { "label": "Turn them into a double agent","effect": { "prestige": 15 } }
+    ]
+  },
+  {
+    "id": "religious_festival",
+    "title": "Festival of the Saints",
+    "description": "A holy festival approaches. Your participation will be noted.",
+    "weight": 8,
+    "condition": null,
+    "choices": [
+      { "label": "Donate generously",  "effect": { "wealth": -20, "prestige": 20, "reputation": "religious" } },
+      { "label": "Attend modestly",    "effect": { "prestige": 5 } },
+      { "label": "Stay home",         "effect": { "prestige": -10 } }
+    ]
+  },
+  {
+    "id": "invention",
+    "title": "A Curious Invention",
+    "description": "A craftsman presents a new contraption that could improve productivity.",
+    "weight": 5,
+    "condition": null,
+    "choices": [
+      { "label": "Fund the invention", "effect": { "wealth": -15, "prestige": 10, "estate_bonus": 1 } },
+      { "label": "Dismiss the idea",  "effect": {} }
+    ]
+  }
+]
